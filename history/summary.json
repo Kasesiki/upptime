@@ -4,17 +4,17 @@
     "url": "https://lyxnxia.space",
     "icon": "https://icons.duckduckgo.com/ip3/lyxnxia.space.ico",
     "slug": "raw-site",
-    "status": "up",
-    "uptime": "71.98%",
-    "uptimeDay": "36.35%",
+    "status": "down",
+    "uptime": "72.30%",
+    "uptimeDay": "53.54%",
     "uptimeWeek": "76.98%",
-    "uptimeMonth": "71.98%",
-    "uptimeYear": "71.98%",
-    "time": 5494,
-    "timeDay": 1298,
-    "timeWeek": 5051,
-    "timeMonth": 5494,
-    "timeYear": 5494,
+    "uptimeMonth": "72.30%",
+    "uptimeYear": "72.30%",
+    "time": 5320,
+    "timeDay": 1019,
+    "timeWeek": 4669,
+    "timeMonth": 5320,
+    "timeYear": 5320,
     "dailyMinutesDown": {
       "2026-11-17": 561,
       "2026-11-18": 881,
@@ -22,7 +22,8 @@
       "2026-11-19": 1440,
       "2026-11-27": 895,
       "2026-11-26": 208,
-      "2026-11-28": 1217
+      "2026-11-28": 1217,
+      "2026-11-29": 0
     }
   },
   {
@@ -30,12 +31,12 @@
     "url": "https://proxy.lyxnxia.space",
     "icon": "https://icons.duckduckgo.com/ip3/proxy.lyxnxia.space.ico",
     "slug": "cf-site",
-    "status": "up",
-    "uptime": "70.27%",
-    "uptimeDay": "36.34%",
+    "status": "down",
+    "uptime": "70.61%",
+    "uptimeDay": "53.55%",
     "uptimeWeek": "77.03%",
-    "uptimeMonth": "70.27%",
-    "uptimeYear": "70.27%",
+    "uptimeMonth": "70.61%",
+    "uptimeYear": "70.61%",
     "time": 2828,
     "timeDay": 2006,
     "timeWeek": 2557,
@@ -48,7 +49,8 @@
       "2026-11-17": 369,
       "2026-11-27": 895,
       "2026-11-26": 203,
-      "2026-11-28": 1217
+      "2026-11-28": 1217,
+      "2026-11-29": 0
     }
   }
 ]
